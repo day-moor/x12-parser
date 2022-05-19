@@ -3,6 +3,7 @@ from __future__ import annotations
 # Segments this parser understands beyond the envelope.
 KNOWN = {
     "204": {"B2", "B2A", "L11", "S5", "N1", "N3", "N4", "G62", "AT8", "L3"},
+    "990": {"B1", "N9", "K1"},
 }
 
 

@@ -3,5 +3,5 @@
 from .envelope import Interchange, Transaction, parse_interchange
 from .errors import X12Error
 
-__version__ = "0.8.0"
+__version__ = "0.9.0"
 __all__ = ["Interchange", "Transaction", "parse_interchange", "X12Error"]
