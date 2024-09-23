@@ -1,17 +1,23 @@
 [project]
-name = "x12kit"
-version = "0.9.4"
-description = "ANSI X12 EDI parser"
+name = "daymoor-x12"
+version = "0.9.4+daymoor.1"
+description = "ANSI X12 EDI parser (Daymoor fork of x12kit 0.9.4)"
 readme = "README.md"
 license = { text = "MIT" }
-requires-python = ">=3.8"
+requires-python = ">=3.10"
 dependencies = []
 
 [project.optional-dependencies]
-test = ["pytest==7.2.1"]
+test = ["pytest==8.3.3"]
 
 [project.urls]
-Homepage = "https://x12kit.example.org"
+Upstream = "https://x12kit.example.org"
+Source = "https://github.com/day-moor/x12-parser"
+
+[[tool.uv.index]]
+name = "daymoor-internal"
+url = "https://pypi.int.daymoor.dev/simple"
+publish-url = "https://pypi.int.daymoor.dev/legacy/"
 
 [build-system]
 requires = ["hatchling"]
