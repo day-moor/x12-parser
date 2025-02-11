@@ -9,5 +9,6 @@
 | Version | Change |
 |---|---|
 | 0.9.4+daymoor.1 | Package renamed to `daymoor-x12`; published to the internal index only |
+| 0.9.4+daymoor.2 | 214 shipment status: AT7 (status details) and MS1 (equipment location) |
 
 We do not plan to send these upstream; the upstream project no longer takes changes.

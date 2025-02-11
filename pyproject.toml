@@ -1,6 +1,6 @@
 [project]
 name = "daymoor-x12"
-version = "0.9.4+daymoor.1"
+version = "0.9.4+daymoor.2"
 description = "ANSI X12 EDI parser (Daymoor fork of x12kit 0.9.4)"
 readme = "README.md"
 license = { text = "MIT" }
